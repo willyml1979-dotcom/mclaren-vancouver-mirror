@@ -1,10 +1,17 @@
 {
   "dealership": "Mclaren Vancouver",
-  "generated_at": "2026-11-18T15:15:26",
-  "vehicle_count": 60,
+  "generated_at": "2026-12-10T03:35:42",
+  "vehicle_count": 63,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Ferrari 330 1967 for salein Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/27609d8159b2.html",
+      "condition": "used",
+      "price": 548888.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "Acura NSX 1991 for salein Vancouver",
       "vin": "JH4NA1156MT000798",
@@ -14,27 +21,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Honda S2000 2000 for salein Vancouver",
-      "vin": "JHMAP114XYT001284",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/ceb04044d476.html",
+      "name": "Ferrari 550 Maranello 1998 for salein Vancouver",
+      "vin": "ZFFZS49AXW0112464",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/18b8869261ab.html",
       "condition": "used",
-      "price": 68888.0,
+      "price": 258888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ferrari F430 2005 for salein Vancouver",
-      "vin": "ZFFEW59A350142252",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/5da6a7ee9fdd.html",
+      "name": "Ferrari 575 2004 for salein Vancouver",
+      "vin": "ZFFBV55A940135851",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/9afe1bec3c1a.html",
       "condition": "used",
-      "price": 269888.0,
+      "price": 145888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Porsche 911 2008 for salein Vancouver",
-      "vin": "WP0ZZZ99Z8S781820",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/ab5d14e1c66a.html",
+      "name": "Ferrari 575 2005 for salein Vancouver",
+      "vin": "ZFFGT61A250145386",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/0afe1f7eaa18.html",
       "condition": "used",
-      "price": 99888.0,
+      "price": 388888.0,
       "price_currency": "CAD"
     },
     {
@@ -42,7 +49,7 @@
       "vin": "ZFFKW64A290165561",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/fd86da937ade.html",
       "condition": "used",
-      "price": 598000.0,
+      "price": 488888.0,
       "price_currency": "CAD"
     },
     {
@@ -50,7 +57,7 @@
       "vin": "WP0CD29929S773455",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/69a38b465141.html",
       "condition": "used",
-      "price": 141888.0,
+      "price": 134888.0,
       "price_currency": "CAD"
     },
     {
@@ -70,11 +77,33 @@
       "price_currency": "CAD"
     },
     {
+      "name": "McLaren 12C 2012 for salein Vancouver",
+      "vin": "SBM11AAA5CW000602",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/9ea98cc1fd51.html",
+      "condition": "used"
+    },
+    {
       "name": "McLaren 600LT 2019 for salein Vancouver",
-      "vin": "SBM13RAA1KW006727",
+      "vin": "SBM13RAA3KW007474",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/68580264846a.html",
       "condition": "used",
       "price": 318888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Porsche 718 Cayman 2020 for salein Vancouver",
+      "vin": "WP0AC2A81LS289118",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/763b791a4420.html",
+      "condition": "used",
+      "price": 158888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ferrari F8 Tributo 2022 for salein Vancouver",
+      "vin": "ZFF92LLA5N0279252",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/1aa55ad1699d.html",
+      "condition": "used",
+      "price": 628888.0,
       "price_currency": "CAD"
     },
     {
@@ -110,22 +139,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Bentley Continental 2024 for salein Vancouver",
-      "vin": "SCBCG2ZG7RC012598",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/02f86e620e2a.html",
-      "condition": "used",
-      "price": 298888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Porsche 718 Cayman 2024 for salein Vancouver",
-      "vin": "WP0AE2A81RK275058",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/4762e4a3448d.html",
-      "condition": "used",
-      "price": 255888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Porsche 911 2024 for salein Vancouver",
       "vin": "WP0CD2A91RS257129",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/d2f1be497226.html",
@@ -150,14 +163,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Porsche Panamera 2025 for salein Vancouver",
-      "vin": "WP0AG2YA9SL070543",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/ea275bf5072c.html",
-      "condition": "used",
-      "price": 189888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Audi RS Q8 2026 for salein Vancouver",
       "vin": "WU1ARBF11TD019033",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/b8de11945df5.html",
@@ -170,7 +175,7 @@
       "vin": "WP0AC2A95TS287008",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/2f828773795e.html",
       "condition": "used",
-      "price": 364888.0,
+      "price": 359888.0,
       "price_currency": "CAD"
     },
     {
@@ -178,13 +183,13 @@
       "vin": "ZFF77XJA7H0227614",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/da6da73b4706.html",
       "condition": "used",
-      "price": 178888.0,
+      "price": 172888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used McLaren 750S for salein Vancouver",
-      "vin": "SBM14BCA9RW008317",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/3041790ee943.html",
+      "name": "Used McLaren 720S for salein Vancouver",
+      "vin": "SBM14FCA3NW006970",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/f0b9ad50df86.html",
       "condition": "used"
     },
     {
@@ -234,6 +239,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "1967 Ferrari 330 1 of 598 | Price in USDin Vancouver",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/b882bb5b93d4.html",
+      "year": 1967,
+      "make": "Ferrari",
+      "model": "330 1 of 598",
+      "condition": "used",
+      "price": 548888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "1991 Acura NSX Sport | Low miles | Collector Gradein Vancouver",
       "vin": "JH4NA1156MT000798",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/cbd95a7f9799.html",
@@ -245,25 +260,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2000 Honda S2000 Future Classic | Low Milesin Vancouver",
-      "vin": "JHMAP114XYT001284",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/9d6663eaa84f.html",
-      "year": 2000,
-      "make": "Honda",
-      "model": "S2000 Future Classic",
+      "name": "1998 Ferrari 550 Maranello 6-Speed Manual | Pricing In USDin Vancouver",
+      "vin": "ZFFZS49AXW0112464",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/5b992c90ebf5.html",
+      "year": 1998,
+      "make": "Ferrari",
+      "model": "550 Maranello 6-Speed Manual",
       "condition": "used",
-      "price": 68888.0,
+      "price": 258888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2005 Ferrari F430 Spider | 6-Speed Gated Manual Conversionin Vancouver",
-      "vin": "ZFFEW59A350142252",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/89032f1d4520.html",
+      "name": "2004 Ferrari 575 | Daytona Seats | Pricing In USDin Vancouver",
+      "vin": "ZFFBV55A940135851",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/b28daf302029.html",
+      "year": 2004,
+      "make": "Ferrari",
+      "model": "575",
+      "condition": "used",
+      "price": 145888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2005 Ferrari 575 Superamerica | Classiche Certified | Pricing In USDin Vancouver",
+      "vin": "ZFFGT61A250145386",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/00e0747ae549.html",
       "year": 2005,
       "make": "Ferrari",
-      "model": "F430 Spider",
+      "model": "575 Superamerica",
       "condition": "used",
-      "price": 269888.0,
+      "price": 388888.0,
       "price_currency": "CAD"
     },
     {
@@ -278,35 +304,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2008 Porsche 911 Turbo | Cobalt Blue Metallicin Vancouver",
-      "vin": "WP0ZZZ99Z8S781820",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/a148663b9e57.html",
-      "year": 2008,
-      "make": "Porsche",
-      "model": "911",
-      "condition": "used",
-      "price": 99888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2009 Ferrari F430 Scuderiain Vancouver",
+      "name": "2009 Ferrari F430 Scuderia | Available until Dec 31st | Price in CADin Vancouver",
       "vin": "ZFFKW64A290165561",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/26d40de64e1c.html",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/12839d8a25d5.html",
       "year": 2009,
       "make": "Ferrari",
-      "model": "F430 Scuderiain Vancouver",
+      "model": "F430 Scuderia",
       "condition": "used",
-      "price": 598000.0,
+      "price": 488888.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2009 Ferrari F430 Scuderia Factory Racing Stripes | Carbon Options | Price in CADin Vancouver",
-      "vin": "ZFFKZ64J000167413",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/597126a9e5ba.html",
-      "year": 2009,
-      "make": "Ferrari",
-      "model": "F430 Scuderia Factory Racing Stripes",
-      "condition": "used"
     },
     {
       "name": "2009 Porsche 911 Turbo | Manualin Vancouver",
@@ -316,7 +322,7 @@
       "make": "Porsche",
       "model": "911",
       "condition": "used",
-      "price": 141888.0,
+      "price": 134888.0,
       "price_currency": "CAD"
     },
     {
@@ -349,8 +355,17 @@
       "make": "Lamborghini",
       "model": "Gallardo LP 560-4 Bicolore",
       "condition": "used",
-      "price": 208888.0,
+      "price": 199888.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2012 McLaren 12C Coupe | Meticulous Preperation For Salein Vancouver",
+      "vin": "SBM11AAA5CW000602",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/8a99e7a228ed.html",
+      "year": 2012,
+      "make": "McLaren",
+      "model": "12C Coupe",
+      "condition": "used"
     },
     {
       "name": "2013 Mercedes-Benz C-Class Black Series | Limited productionin Vancouver",
@@ -375,6 +390,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Mercedes-Benz G-Class AMG G 65in Vancouver",
+      "vin": "WDCYC7FF6GX245881",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/bb5174c6b9a4.html",
+      "year": 2016,
+      "make": "Mercedes-Benz",
+      "model": "G-Class AMG G 65in Vancouver",
+      "condition": "used",
+      "price": 164888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Ferrari California T Color Upon Request Interior Elementsin Vancouver",
       "vin": "ZFF77XJA7H0227614",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/c537438e0146.html",
@@ -382,7 +408,7 @@
       "make": "Ferrari",
       "model": "California T Color Upon Request Interior Elementsin Vancouver",
       "condition": "used",
-      "price": 178888.0,
+      "price": 172888.0,
       "price_currency": "CAD"
     },
     {
@@ -393,7 +419,7 @@
       "make": "McLaren",
       "model": "600LT 1-Year McLaren Qualified CPO Warrantyin Vancouver",
       "condition": "used",
-      "price": 308888.0,
+      "price": 318888.0,
       "price_currency": "CAD"
     },
     {
@@ -405,6 +431,48 @@
       "model": "600LT 1-Year McLaren Qualified CPO Warrantyin Vancouver",
       "condition": "used",
       "price": 318888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Porsche 718 Cayman GT4 | CPO | Full PPFin Vancouver",
+      "vin": "WP0AC2A81LS289118",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/dc46d349c7dd.html",
+      "year": 2020,
+      "make": "Porsche",
+      "model": "718",
+      "condition": "used",
+      "price": 158888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ferrari F8 Tributo Off-Catalogue Extra Range Leather Interior | Full body stealth PPFin Vancouver",
+      "vin": "ZFF92LLA5N0279252",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/6f8988751676.html",
+      "year": 2022,
+      "make": "Ferrari",
+      "model": "F8 Tributo Off-Catalogue Extra Range Leather Interior",
+      "condition": "used",
+      "price": 628888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 McLaren 720S Canada Edition 1/10 | 1-Year McLaren Qualified CPO Warrantyin Vancouver",
+      "vin": "SBM14FCA3NW006970",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/f8ba5fd1959d.html",
+      "year": 2022,
+      "make": "McLaren",
+      "model": "720S Canada Edition 1/10",
+      "condition": "used"
+    },
+    {
+      "name": "2022 Mercedes-Benz GLS-Class AMG GLS 63 | 3-Row Seating | Full body stealth PPFin Vancouver",
+      "vin": "4JGFF8KE0NA832497",
+      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/eaa150cef89b.html",
+      "year": 2022,
+      "make": "Mercedes-Benz",
+      "model": "GLS",
+      "condition": "used",
+      "price": 119888.0,
       "price_currency": "CAD"
     },
     {
@@ -463,37 +531,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Bentley Continental GT Azure | Stunning Specificationin Vancouver",
-      "vin": "SCBCG2ZG7RC012598",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/5df5fbea4cb1.html",
-      "year": 2024,
-      "make": "Bentley",
-      "model": "Continental GT Azure",
-      "condition": "used",
-      "price": 298888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 McLaren 750S Spider | 1-Year McLaren Qualified CPO Warrantyin Vancouver",
-      "vin": "SBM14BCA9RW008317",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/3c7cc9a4ad39.html",
-      "year": 2024,
-      "make": "McLaren",
-      "model": "750S Spider",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Porsche 718 Cayman GT4 RS | Weissach | Lift | PCCBin Vancouver",
-      "vin": "WP0AE2A81RK275058",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/8fd201f61c75.html",
-      "year": 2024,
-      "make": "Porsche",
-      "model": "718",
-      "condition": "used",
-      "price": 255888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Porsche 911 Targa 4Sin Vancouver",
       "vin": "WP0BB2A90RS233972",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/1b74a5a0fee3.html",
@@ -538,17 +575,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Porsche Panamera GTS | Balance of CPO until 5/29/31 | Timeless Specificationin Vancouver",
-      "vin": "WP0AG2YA9SL070543",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/2c2f8819ef57.html",
-      "year": 2025,
-      "make": "Porsche",
-      "model": "Panamera",
-      "condition": "used",
-      "price": 189888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Audi RS Q8 Performance | LST Paidin Vancouver",
       "vin": "WU1ARBF11TD019033",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/f94b76a92a6f.html",
@@ -560,14 +586,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Porsche 911 GT3in Vancouver",
+      "name": "2026 Porsche 911 GT3 | Manual | Fresh Servicein Vancouver",
       "vin": "WP0AC2A95TS287008",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/used/38e82be5a628.html",
       "year": 2026,
       "make": "Porsche",
       "model": "911",
       "condition": "used",
-      "price": 364888.0,
+      "price": 359888.0,
       "price_currency": "CAD"
     }
   ]
