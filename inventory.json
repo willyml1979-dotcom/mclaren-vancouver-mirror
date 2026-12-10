@@ -1,7 +1,7 @@
 {
   "dealership": "Mclaren Vancouver",
-  "generated_at": "2026-12-10T03:35:42",
-  "vehicle_count": 63,
+  "generated_at": "2026-12-10T03:49:08",
+  "vehicle_count": 61,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -202,7 +202,7 @@
     },
     {
       "name": "McLaren 600LT 2019 for salein Vancouver",
-      "vin": "SBM13RAA1KW006727",
+      "vin": "SBM13RAA3KW007474",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/new/d3dc02c52144.html",
       "condition": "new",
       "price": 318888.0,
@@ -213,29 +213,15 @@
       "vin": "WP0AD2A94PS257680",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/new/b29cbd73f332.html",
       "condition": "new",
-      "price": 328888.0,
+      "price": 318888.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "Bentley Continental 2024 for salein Vancouver",
-      "vin": "SCBCG2ZG7RC012598",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/new/02f86e620e2a.html",
-      "condition": "new",
-      "price": 298888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "McLaren 750S 2024 for salein Vancouver",
-      "vin": "SBM14BCA9RW008317",
-      "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/new/41913fddada3.html",
-      "condition": "new"
     },
     {
       "name": "Audi RS Q8 2026 for salein Vancouver",
       "vin": "WU1ARBF11TD019033",
       "url": "https://willyml1979-dotcom.github.io/mclaren-vancouver-mirror/new/b8de11945df5.html",
       "condition": "new",
-      "price": 169888.0,
+      "price": 164888.0,
       "price_currency": "CAD"
     },
     {
